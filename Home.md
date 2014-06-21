@@ -1,3 +1,3 @@
 [[json-fortran-logo-250px.png]]
 
-Welcome to the json-fortran wiki!  This page is currently under construction.
+**json-fortran** is a [JSON](http://json.org) API written in modern Fortran.  See the [main page](https://github.com/jacobwilliams/json-fortran) for more details.
