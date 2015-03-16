@@ -1,6 +1,15 @@
 # Unicode how-to
 This page describes how to use json-fortran with Unicode support.
 
+### Table of contents
+1. [Enabling Unicode](#enabling-unicode)
+ 1. [System introspection and build configuration](#system-introspection-and-build-configuration)
+ 1. [Why bother with system introspection?](#why-bother-with-system-introspection)
+1. [Ensuring your code works reliably and portably when linking and compiling against json-fortran](#ensuring-your-code-works-reliably-and-portably-when-linking-and-compiling-against-json-fortran)
+ 1. [Character named constants and Gfortran bug 65141](#character-named-constants-and-gfortran-bug-65141)
+ 1. [Proper specification of character kinds (types)](#proper-specification-of-character-kinds-types)
+ 1. [Dealing with Unicode characters that need to be embedded in source code](#dealing-with-unicode-characters-that-need-to-be-embedded-in-source-code)
+
 ## Enabling Unicode
 At the time of this writing, the only compiler that has been tested with json-fortran and also supports ISO 10646/UCS4 characters is Gfortran >= 4.9.2. In fact, the Fortran 2008 standard does not require compilers to support UCS4/Unicode, and merely specifies how this support is to be implemented, should a compiler vendor choose to do so.
 
