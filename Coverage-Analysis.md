@@ -1,5 +1,5 @@
 # Test coverage
-The code coverage information on this page was [automatically generated](https://github.com/szaghi/FoBiS/wiki/fobos-intrinsic-rules-gcov-analyzer) by the [FoBiS.py](https://github.com/szaghi/FoBiS) build tool and [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for the master branch of [json-fortran](https://github.com/jacobwilliams/json-fortran). This same information is sent to [coveralls](https://coveralls.io/r/jacobwilliams/json-fortran) and produces the badge shown on the README.md.
+The code coverage information on this page was [automatically generated](https://github.com/szaghi/FoBiS/wiki/fobos-intrinsic-rules-gcov-analyzer) by the [FoBiS.py](https://github.com/szaghi/FoBiS) build tool and [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for the master branch of [json-fortran](https://github.com/jacobwilliams/json-fortran). This same information is sent to [Codecov.io](http://codecov.io/github/jacobwilliams/json-fortran?branch=master) and produces the badge shown on the README.md. [Codecov.io](http://codecov.io/github/jacobwilliams/json-fortran?branch=master) can [suggest chunks of the library that are uncovered](https://codecov.io/github/jacobwilliams/json-fortran/features/suggestions?ref=master) and will make the largest impact on the overall coverage. This is a good place to start when trying to increase code coverage.
 
 ### Coverage analysis of *json_module.F90*
 
@@ -191,5 +191,4 @@ Many of the procedures below are private specific procedures only accessible thr
  + *subroutine* **real_to_string**: tested **42** times 
  + *subroutine* **compact_real_string**: tested **42** times 
  + *subroutine* **json_print_error_message**: tested **3** times 
-
 
