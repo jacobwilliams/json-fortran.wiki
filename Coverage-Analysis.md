@@ -46,16 +46,16 @@ FoBiS.py rule -gcov_analyzer . # produce json_module.F90.gcov.md
 |Metrics Analysis|||
 | --- | --- | --- |
 |Number of executable lines                     |1461||
-|Number of executed lines                       |1180|81%|
-|Number of unexecuted lines                     |281|19%|
-|Number of average hits per executed lines      |666745||
+|Number of executed lines                       |1197|82%|
+|Number of unexecuted lines                     |264|18%|
+|Number of average hits per executed lines      |657276||
 |Number of procedures                           |162||
-|Number of executed procedures                  |132|81%|
-|Number of unexecuted procedures                |30|19%|
-|Number of average hits per executed procedures |48786||
+|Number of executed procedures                  |135|83%|
+|Number of unexecuted procedures                |27|17%|
+|Number of average hits per executed procedures |47702||
 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:xM&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=81%25%7c19%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:xM&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=81%25%7c19%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:yL&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=82%25%7c18%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=83%25%7c17%25)]()
 
 #### Unexecuted procedures
 Many of the procedures below are private specific procedures only
@@ -74,7 +74,6 @@ to an un-exercised specific procedure.
  + *subroutine* **json_value_add_string_val_ascii**
  + *subroutine* **json_value_add_string_vec_name_ascii**
  + *subroutine* **json_value_add_string_vec_val_ascii**
- + *subroutine* **wrap_json_value_get_by_name_chars**
  + *subroutine* **wrap_json_get_integer_with_path**
  + *subroutine* **json_get_integer_vec**
  + *subroutine* **get_int_from_array**
@@ -89,8 +88,6 @@ to an un-exercised specific procedure.
  + *subroutine* **get_logical_from_array**
  + *subroutine* **wrap_json_get_logical_vec_with_path**
  + *subroutine* **wrap_json_get_string_with_path**
- + *subroutine* **json_get_string_vec**
- + *subroutine* **get_chars_from_array**
  + *subroutine* **wrap_json_get_array_with_path**
  + *subroutine* **add_character_to_string**
 
@@ -168,7 +165,8 @@ to an un-exercised specific procedure.
  + *subroutine* **json_value_add_string_vec**: tested **12** times
  + *subroutine* **wrap_json_value_add_string_vec**: tested **6** times
  + *subroutine* **json_value_get_by_index**: tested **58** times
- + *subroutine* **json_value_get_by_name_chars**: tested **177** times
+ + *subroutine* **json_value_get_by_name_chars**: tested **179** times
+ + *subroutine* **wrap_json_value_get_by_name_chars**: tested **1** times
  + *subroutine* **json_value_to_string**: tested **7** times
  + *subroutine* **json_print_1**: tested **14** times
  + *subroutine* **json_print_2**: tested **2** times
@@ -186,12 +184,14 @@ to an un-exercised specific procedure.
  + *subroutine* **json_get_logical**: tested **4** times
  + *subroutine* **json_get_logical_with_path**: tested **4** times
  + *subroutine* **wrap_json_get_logical_with_path**: tested **1** times
- + *subroutine* **json_get_string**: tested **58** times
+ + *subroutine* **json_get_string**: tested **64** times
  + *subroutine* **json_get_string_with_path**: tested **80** times
+ + *subroutine* **json_get_string_vec**: tested **2** times
+ + *subroutine* **get_chars_from_array**: tested **6** times
  + *subroutine* **json_get_string_vec_with_path**: tested **4** times
  + *subroutine* **get_chars_from_array**: tested **20** times
  + *subroutine* **wrap_json_get_string_vec_with_path**: tested **1** times
- + *subroutine* **json_get_array**: tested **14** times
+ + *subroutine* **json_get_array**: tested **16** times
  + *subroutine* **json_get_array_with_path**: tested **14** times
  + *subroutine* **json_parse_file**: tested **19** times
  + *subroutine* **json_parse_string**: tested **11** times
