@@ -49,9 +49,9 @@ FoBiS.py rule -gcov_analyzer . # produce json_module.F90.gcov.md
 |Number of executed lines                       |1180|81%|
 |Number of unexecuted lines                     |281|19%|
 |Number of average hits per executed lines      |666745||
-|Number of procedures                           |163||
+|Number of procedures                           |162||
 |Number of executed procedures                  |132|81%|
-|Number of unexecuted procedures                |31|19%|
+|Number of unexecuted procedures                |30|19%|
 |Number of average hits per executed procedures |48786||
 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:xM&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=81%25%7c19%25)]()
@@ -63,7 +63,6 @@ accessible through a public overloaded interface, so to test them the
 generic procedure must be called with the correct arguments to resolve
 to an un-exercised specific procedure.
 
- + *subroutine* **array_callback_func**
  + *subroutine* **wrap_json_file_get_double_vec**
  + *subroutine* **json_file_get_logical_vec**
  + *subroutine* **wrap_json_file_get_logical_vec**
