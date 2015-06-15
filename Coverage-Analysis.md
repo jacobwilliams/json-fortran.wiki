@@ -46,9 +46,9 @@ FoBiS.py rule -gcov_analyzer . # produce json_module.F90.gcov.md
 |Metrics Analysis|||
 | --- | --- | --- |
 |Number of executable lines                     |1461||
-|Number of executed lines                       |1197|82%|
-|Number of unexecuted lines                     |264|18%|
-|Number of average hits per executed lines      |657276||
+|Number of executed lines                       |1202|82%|
+|Number of unexecuted lines                     |259|18%|
+|Number of average hits per executed lines      |654542||
 |Number of procedures                           |162||
 |Number of executed procedures                  |135|83%|
 |Number of unexecuted procedures                |27|17%|
@@ -93,7 +93,7 @@ to an un-exercised specific procedure.
 
 #### Executed procedures
 
- + *subroutine* **destroy_json_data**: tested **1554248** times
+ + *subroutine* **destroy_json_data**: tested **1554244** times
  + *subroutine* **json_file_destroy**: tested **20** times
  + *subroutine* **json_file_move_pointer**: tested **2** times
  + *subroutine* **json_file_load**: tested **19** times
@@ -126,7 +126,7 @@ to an un-exercised specific procedure.
  + *subroutine* **json_throw_exception**: tested **28** times
  + *subroutine* **wrap_json_throw_exception**: tested **3** times
  + *subroutine* **json_check_for_errors**: tested **6** times
- + *subroutine* **json_value_create**: tested **777128** times
+ + *subroutine* **json_value_create**: tested **777126** times
  + *subroutine* **json_value_remove**: tested **10** times
  + *subroutine* **json_value_remove_if_present**: tested **2** times
  + *subroutine* **wrap_json_value_remove_if_present**: tested **1** times
@@ -145,7 +145,7 @@ to an un-exercised specific procedure.
  + *subroutine* **json_update_integer**: tested **2** times
  + *subroutine* **json_update_string**: tested **6** times
  + *subroutine* **wrap_json_update_string**: tested **1** times
- + *subroutine* **json_value_add_member**: tested **777068** times
+ + *subroutine* **json_value_add_member**: tested **777066** times
  + *subroutine* **json_value_add_double**: tested **44** times
  + *subroutine* **wrap_json_value_add_double**: tested **21** times
  + *subroutine* **json_value_add_double_vec**: tested **24** times
@@ -170,7 +170,7 @@ to an un-exercised specific procedure.
  + *subroutine* **json_value_to_string**: tested **7** times
  + *subroutine* **json_print_1**: tested **14** times
  + *subroutine* **json_print_2**: tested **2** times
- + *subroutine* **write_it**: tested **2257** times
+ + *subroutine* **write_it**: tested **2251** times
  + *subroutine* **json_get_by_path**: tested **108** times
  + *subroutine* **wrap_json_get_by_path**: tested **1** times
  + *subroutine* **json_get_integer**: tested **10** times
@@ -184,7 +184,7 @@ to an un-exercised specific procedure.
  + *subroutine* **json_get_logical**: tested **4** times
  + *subroutine* **json_get_logical_with_path**: tested **4** times
  + *subroutine* **wrap_json_get_logical_with_path**: tested **1** times
- + *subroutine* **json_get_string**: tested **64** times
+ + *subroutine* **json_get_string**: tested **66** times
  + *subroutine* **json_get_string_with_path**: tested **80** times
  + *subroutine* **json_get_string_vec**: tested **2** times
  + *subroutine* **get_chars_from_array**: tested **6** times
@@ -209,8 +209,8 @@ to an un-exercised specific procedure.
  + *subroutine* **wrap_json_value_create_string**: tested **1** times
  + *subroutine* **json_value_create_null**: tested **2** times
  + *subroutine* **wrap_json_value_create_null**: tested **1** times
- + *subroutine* **json_value_create_object**: tested **38** times
- + *subroutine* **wrap_json_value_create_object**: tested **19** times
+ + *subroutine* **json_value_create_object**: tested **36** times
+ + *subroutine* **wrap_json_value_create_object**: tested **18** times
  + *subroutine* **json_value_create_array**: tested **4** times
  + *subroutine* **wrap_json_value_create_array**: tested **2** times
  + *subroutine* **to_logical**: tested **19928** times
@@ -218,7 +218,7 @@ to an un-exercised specific procedure.
  + *subroutine* **to_double**: tested **39916** times
  + *subroutine* **to_string**: tested **497690** times
  + *subroutine* **to_null**: tested **10** times
- + *subroutine* **to_object**: tested **79706** times
+ + *subroutine* **to_object**: tested **79704** times
  + *subroutine* **to_array**: tested **39882** times
  + *subroutine* **parse_string**: tested **2110528** times
  + *subroutine* **parse_for_chars**: tested **19920** times
