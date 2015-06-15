@@ -55,7 +55,7 @@ FoBiS.py rule -gcov_analyzer . # produce json_module.F90.gcov.md
 |Number of average hits per executed procedures |47702||
 
 [![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=83%25%7c17%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=83%25%7c16%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=84%25%7c16%25)]()
 
 #### Unexecuted procedures
 Many of the procedures below are private specific procedures only
