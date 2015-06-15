@@ -45,17 +45,17 @@ FoBiS.py rule -gcov_analyzer . # produce json_module.F90.gcov.md
 
 |Metrics Analysis|||
 | --- | --- | --- |
-|Number of executable lines                     |1461||
-|Number of executed lines                       |1202|82%|
-|Number of unexecuted lines                     |259|18%|
+|Number of executable lines                     |1453||
+|Number of executed lines                       |1202|83%|
+|Number of unexecuted lines                     |251|17%|
 |Number of average hits per executed lines      |654542||
-|Number of procedures                           |162||
-|Number of executed procedures                  |135|83%|
-|Number of unexecuted procedures                |27|17%|
+|Number of procedures                           |161||
+|Number of executed procedures                  |135|84%|
+|Number of unexecuted procedures                |26|16%|
 |Number of average hits per executed procedures |47702||
 
-[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:yL&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=82%25%7c18%25)]()
-[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=83%25%7c17%25)]()
+[![lines](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20executable%20lines&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=83%25%7c17%25)]()
+[![procedures](http://www.google.com/chart?cht=p&chs=300x150&chd=s:zK&chtt=Coverage%20of%20procedures&chdl=Executed%7cUnexecuted&chco=008000|FF0000&chl=83%25%7c16%25)]()
 
 #### Unexecuted procedures
 Many of the procedures below are private specific procedures only
@@ -89,7 +89,6 @@ to an un-exercised specific procedure.
  + *subroutine* **wrap_json_get_logical_vec_with_path**
  + *subroutine* **wrap_json_get_string_with_path**
  + *subroutine* **wrap_json_get_array_with_path**
- + *subroutine* **add_character_to_string**
 
 #### Executed procedures
 
