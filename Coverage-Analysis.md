@@ -16,7 +16,7 @@ good place to start when trying to increase code coverage. Let’s keep the cove
 
 ![codecov.io](http://codecov.io/github/jacobwilliams/json-fortran/branch.svg?branch=master)
 
-Note: Codecov.io is currently [not accurately graphing coverage when merging coverage](https://github.com/codecov/support/issues/27) from different travis-ci builds.
+Note: gcov is currently producing erroneous output for the unicode enabled build, which results in wrong unified coverage information.
 
 ### Generating this coverage information
 Since Unicode support has been added to json-fortran and the library
