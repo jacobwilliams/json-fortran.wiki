@@ -1,5 +1,3 @@
-Example Usage
----------------
 On this page, the basic functionality of the JSON-Fortran library is illustrated. The full API documentation can be found [here](http://jacobwilliams.github.io/json-fortran/). In addition, there are various units tests in the [src/tests](https://github.com/jacobwilliams/json-fortran/tree/master/src/tests) directory that may be helpful.
 
 ### Reading JSON from a file
