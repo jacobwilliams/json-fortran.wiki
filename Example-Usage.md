@@ -1,10 +1,10 @@
-On this page, the basic functionality of the JSON-Fortran library is illustrated. The full API documentation can be found [here](http://jacobwilliams.github.io/json-fortran/). In addition, there are various units tests in the [src/tests](https://github.com/jacobwilliams/json-fortran/tree/master/src/tests) directory that may be helpful.
+On this page, the basic functionality of the JSON-Fortran library is illustrated. The full API documentation can be found [here](http://jacobwilliams.github.io/json-fortran/). In addition, there are various unit tests in the [src/tests](https://github.com/jacobwilliams/json-fortran/tree/master/src/tests) directory that may be helpful.
 
 ### Reading JSON from a file
 
 Reading a JSON file and getting data from it is fairly
 straightforward using the `json_file` class.  Here is an example.  See unit tests 1 and 3-6
-for more examples. The source files may be found in `src/tests/`.
+for more examples.
 
 ```fortran
     program example1
@@ -70,7 +70,7 @@ To print the JSON file (either to a file or the console), the `print_file` metho
 ### Building a JSON file from scratch
 
 Constructing a JSON file element by element is slightly more complicated and involves the use
-of `json_value` pointers.  For more examples see unit tests 2, 4 and 7 in `src/tests/`.
+of `json_value` pointers.  For more examples see unit tests 2, 4 and 7.
 
 ```fortran
     program example2
