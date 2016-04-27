@@ -46,8 +46,8 @@ real(wp),dimension(:),allocatable :: x0
 type(json_file) :: config
 logical :: found
 
-!initialize the module:
-call json_initialize()
+!initialize the class:
+call config%initialize()
 
 !load the file:
 call config%load_file('config.json'); if (json_failed()) stop
