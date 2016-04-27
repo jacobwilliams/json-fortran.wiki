@@ -11,12 +11,14 @@ for more examples.
 
         use json_module
 
+        implicit none
+
         type(json_file) :: json
         logical :: found
         integer :: i,j,k
 
-        ! initialize the module
-        call json_initialize()
+        ! initialize the class
+        call json%initialize()
 
         ! read the file
         call json%load_file(filename = '../files/inputs/test1.json')
@@ -35,7 +37,7 @@ for more examples.
 
         ! clean up
         call json%destroy()
-        if (json_failed()) stop 1
+        if (json%failed()) stop 1
 
     end program example1
 ```
@@ -70,44 +72,46 @@ To print the JSON file (either to a file or the console), the `print_file` metho
 ### Building a JSON file from scratch
 
 Constructing a JSON file element by element is slightly more complicated and involves the use
-of `json_value` pointers.  For more examples see unit tests 2, 4 and 7.
+of `json_value` pointers. In order to manipulate these pointers a `json_core` class is provided. For more examples see unit tests 2, 4 and 7.
 
 ```fortran
     program example2
 
         use,intrinsic :: iso_fortran_env, only: wp => real64
-
         use json_module
 
+        implicit none
+
+        type(json_core) :: json
         type(json_value),pointer :: p, inp
 
-        ! initialize the module
-        call json_initialize()
+        ! initialize the class
+        call json%initialize()
 
         ! initialize the structure:
-        call json_create_object(p,'')
+        call json%create_object(p,'')
 
         ! add an "inputs" object to the structure:
-        call json_create_object(inp,'inputs')
-        call json_add(p, inp) !add it to the root
+        call json%create_object(inp,'inputs')
+        call json%add(p, inp) !add it to the root
 
         ! add some data to inputs:
-        call json_add(inp, 't0', 0.1_wp)
-        call json_add(inp, 'tf', 1.1_wp)
-        call json_add(inp, 'x0', 9999.0000d0)
-        call json_add(inp, 'integer_scalar', 787)
-        call json_add(inp, 'integer_array', [2,4,99])
-        call json_add(inp, 'names', ['aaa','bbb','ccc'])
-        call json_add(inp, 'logical_scalar', .true.)
-        call json_add(inp, 'logical_vector', [.true., .false., .true.])
+        call json%add(inp, 't0', 0.1_wp)
+        call json%add(inp, 'tf', 1.1_wp)
+        call json%add(inp, 'x0', 9999.0000d0)
+        call json%add(inp, 'integer_scalar', 787)
+        call json%add(inp, 'integer_array', [2,4,99])
+        call json%add(inp, 'names', ['aaa','bbb','ccc'])
+        call json%add(inp, 'logical_scalar', .true.)
+        call json%add(inp, 'logical_vector', [.true., .false., .true.])
         nullify(inp)  !don't need this anymore
 
         ! write the file:
-        call json_print(p,'../files/example2.json')
+        call json%print(p,'../files/example2.json')
 
         !cleanup:
-        call json_destroy(p)
-        if (json_failed()) stop 1
+        call json%destroy(p)
+        if (json%failed()) stop 1
 
     end program example2
 ```
