@@ -277,3 +277,7 @@ digraph json {
 ### Figure
 
 [[json.png]]
+
+### See also
+
+* [(Modern?) Fortran directed graphs library](https://groups.google.com/forum/#!topic/comp.lang.fortran/SCVq2_FbAyY) [comp.lang.fortran]
