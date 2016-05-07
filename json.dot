@@ -1,0 +1,41 @@
+digraph json {
+
+  graph [ dpi = 300 ]
+
+  0 [shape=circle,fillcolor="HoneyDew",style=filled,label="root"]
+  1 [shape=circle,fillcolor="cornsilk",style=filled,label="glossary"]
+  0->1;
+  2 [shape=circle,fillcolor="cornsilk",style=filled,label="title"]
+  1->2;
+  3 [shape=circle,fillcolor="cornsilk",style=filled,label="GlossDiv"]
+  1->3;
+  4 [shape=circle,fillcolor="cornsilk",style=filled,label="title"]
+  3->4;
+  5 [shape=circle,fillcolor="cornsilk",style=filled,label="GlossList"]
+  3->5;
+  6 [shape=circle,fillcolor="cornsilk",style=filled,label="GlossEntry"]
+  5->6;
+  7 [shape=circle,fillcolor="cornsilk",style=filled,label="ID"]
+  6->7;
+  8 [shape=circle,fillcolor="cornsilk",style=filled,label="SortAs"]
+  6->8;
+  9 [shape=circle,fillcolor="cornsilk",style=filled,label="GlossTerm"]
+  6->9;
+  10 [shape=circle,fillcolor="cornsilk",style=filled,label="Acronym"]
+  6->10;
+  11 [shape=circle,fillcolor="cornsilk",style=filled,label="Abbrev"]
+  6->11;
+  12 [shape=circle,fillcolor="cornsilk",style=filled,label="GlossDef"]
+  6->12;
+  13 [shape=circle,fillcolor="cornsilk",style=filled,label="para"]
+  12->13;
+  14 [shape=circle,fillcolor="cornsilk",style=filled,label="GlossSeeAlso"]
+  12->14;
+  15 [shape=circle,fillcolor="cornsilk",style=filled,label="GML"]
+  14->15;
+  16 [shape=circle,fillcolor="cornsilk",style=filled,label="XML"]
+  14->16;
+  17 [shape=circle,fillcolor="cornsilk",style=filled,label="GlossSee"]
+  6->17;
+
+}

@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Example Usage]]
+* [[Graphviz Example]]
 * [[Unicode How To]]
 
 **Developers**
