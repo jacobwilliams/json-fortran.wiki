@@ -1,7 +1,7 @@
 **Users**
 
 * [[Home]]
-* [[Basic Usage]]
+* [[Example Usage]]
  * [[Graphviz Example]]
 * [[Unicode How To]]
 
