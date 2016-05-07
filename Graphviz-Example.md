@@ -1,6 +1,6 @@
 # Graphviz Example
 
-This example shows you how to generate a [directed graph](https://en.wikipedia.org/wiki/Directed_graph) of a JSON structure using [Graphviz](www.graphviz.org/).
+This example shows you how to generate a [directed graph](https://en.wikipedia.org/wiki/Directed_graph) of a JSON structure using [Graphviz](http://www.graphviz.org/).
 
 ### JSON data
 
