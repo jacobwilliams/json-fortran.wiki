@@ -1,8 +1,8 @@
 **Users**
 
 * [[Home]]
-* [[Example Usage]]
-* [[Graphviz Example]]
+* [[Basic Usage]]
+ * [[Graphviz Example]]
 * [[Unicode How To]]
 
 **Developers**
