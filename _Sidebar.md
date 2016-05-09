@@ -1,8 +1,9 @@
 **Users**
 
 * [[Home]]
-* [[Example Usage]]
- * [[5.0 Changes]]
+* [[Updating to v5.0|5.0 Changes]]
+* Examples
+ * [[Basic Examples|Example Usage]]
  * [[Graphviz Example]]
 * [[Unicode How To]]
 
