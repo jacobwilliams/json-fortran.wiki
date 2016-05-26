@@ -6,6 +6,7 @@
  * [[Basic Examples|Example Usage]]
  * [[Graphviz Example]]
 * [[Unicode How To]]
+* [[Projects Using JSON-Fortran|projects]]
 
 **Developers**
 
