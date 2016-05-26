@@ -1,4 +1,4 @@
-### Some projects using json-fortran
+### Some projects using JSON-Fortran
 
 *Feel free to update this list to include your own project.*
 
