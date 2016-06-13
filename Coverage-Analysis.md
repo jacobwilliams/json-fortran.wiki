@@ -14,7 +14,7 @@ README.md. Please use [Codecov.io](https://codecov.io/gh/jacobwilliams/json-fort
 to find uncovered hunks, and then add unit tests to test them. This is a
 good place to start when trying to increase code coverage. Let’s keep the coverage trending upwards over time!
 
-![codecov.io](https://codecov.io/gh/jacobwilliams/json-fortran/branch/master/graphs/commits.svg)
+[![codecov.io](https://codecov.io/gh/jacobwilliams/json-fortran/branch/master/graphs/commits.svg)](https://codecov.io/gh/jacobwilliams/json-fortran/branch/master/commits)
 
 Note: gcov is currently producing erroneous output for the unicode enabled build, which results in wrong unified coverage information, and which we have gone through great pains to correct. If/when the gcov bug is fixed, the work around needs to be removed.
 
