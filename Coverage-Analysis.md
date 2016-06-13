@@ -8,15 +8,13 @@ by the [FoBiS.py](https://github.com/szaghi/FoBiS) build tool and
 branch of
 [json-fortran](https://github.com/jacobwilliams/json-fortran). This
 same information is sent to
-[Codecov.io](https://codecov.io/gh/zbeekman/json-fortran/branch/master/graphs/commits.svg)
+[Codecov.io](https://codecov.io/gh/jacobwilliams/json-fortran/branch/master)
 and produces the badge shown on the
-README.md. [Codecov.io](http://codecov.io/github/jacobwilliams/json-fortran?branch=master)
-can
-[suggest chunks of the library that are uncovered](https://codecov.io/github/jacobwilliams/json-fortran/features/suggestions?ref=master)
-and will make the largest impact on the overall coverage. This is a
+README.md. Please use [Codecov.io](https://codecov.io/gh/jacobwilliams/json-fortran/branch/master)
+to find uncovered hunks, and then add unit tests to test them. This is a
 good place to start when trying to increase code coverage. Let’s keep the coverage trending upwards over time!
 
-![codecov.io](http://codecov.io/github/jacobwilliams/json-fortran/branch.svg?branch=master)
+![codecov.io](https://codecov.io/gh/jacobwilliams/json-fortran/branch/master/graphs/commits.svg)
 
 Note: gcov is currently producing erroneous output for the unicode enabled build, which results in wrong unified coverage information, and which we have gone through great pains to correct. If/when the gcov bug is fixed, the work around needs to be removed.
 
