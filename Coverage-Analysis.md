@@ -8,7 +8,7 @@ by the [FoBiS.py](https://github.com/szaghi/FoBiS) build tool and
 branch of
 [json-fortran](https://github.com/jacobwilliams/json-fortran). This
 same information is sent to
-[Codecov.io](http://codecov.io/github/jacobwilliams/json-fortran?branch=master)
+[Codecov.io](https://codecov.io/gh/zbeekman/json-fortran/branch/master/graphs/commits.svg)
 and produces the badge shown on the
 README.md. [Codecov.io](http://codecov.io/github/jacobwilliams/json-fortran?branch=master)
 can
@@ -45,4 +45,3 @@ gccr.pl -n -c json_module-no-unicode.F90.gcov no-unicode json_module-unicode.F90
 rm json_module-no-unicode.F90.gcov json_module-unicode.F90.gcov # just leave the merged copy
 FoBiS.py rule -gcov_analyzer . # produce json_module.F90.gcov.md
 ```
-
