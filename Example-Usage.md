@@ -60,6 +60,24 @@ After reading a JSON file, if you want to change the values of some of the varia
     call json%update('version.patch',0,found)  !change patch to 0
 ```
 
+### Specifying paths
+
+There are two ways to specify the path to a JSON variable:
+
+ * Default
+ * [RFC 6901](https://tools.ietf.org/html/rfc6901)
+
+For the default way, the following special characters are used to denote paths:
+````
+  $         - root
+  @         - this
+  .         - child object member
+  [] or ()  - child array element
+````
+Thus, if any of these characters are present in the name key, the `get_by_path` methods cannot be used to get the value. In that case, the `get_child` methods would need to be used.
+
+Alternately, [RFC 6901](https://tools.ietf.org/html/rfc6901) paths can be used to retrieve any variable in a JSON structure. To specify this method, set `use_rfc6901_paths ` in the appropriate `initialize` method to `.true.`.
+
 ### Writing a JSON file
 
 To print the JSON file (either to a file or the console), the `print_file` method can be used.  For the above example:
