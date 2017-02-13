@@ -50,7 +50,7 @@ logical :: found
 call config%initialize()
 
 !load the file:
-call config%load_file('config.json'); if (json_failed()) stop
+call config%load_file('config.json'); if (config%failed()) stop
 
 !read in the data:
 call config%get('t0',t0,found); if (.not. found) stop
