@@ -3,8 +3,8 @@
 * [[Home]]
 * [[Updating to v5.0|5.0 Changes]]
 * Examples
- * [[Basic Examples|Example Usage]]
- * [[Graphviz Example]]
+  * [[Basic Examples|Example Usage]]
+  * [[Graphviz Example]]
 * [[Unicode How To]]
 * [[Projects Using JSON-Fortran|projects]]
 
