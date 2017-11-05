@@ -62,10 +62,11 @@ After reading a JSON file, if you want to change the values of some of the varia
 
 ### Specifying paths
 
-There are two ways to specify the path to a JSON variable:
+There are three ways to specify the path to a JSON variable. This is done using the `path_mode` argument of the various `initialize` methods. The value values are:
 
- * Default
- * [RFC 6901](https://tools.ietf.org/html/rfc6901)
+ 1. Default
+ 2. [RFC 6901](https://tools.ietf.org/html/rfc6901)
+ 3. [JSONPath "Bracket Notation"](http://goessner.net/articles/JsonPath/)
 
 For the default way, the following special characters are used to denote paths:
 ````
@@ -74,9 +75,11 @@ For the default way, the following special characters are used to denote paths:
   .         - child object member
   [] or ()  - child array element
 ````
-Thus, if any of these characters are present in the name key, the `get_by_path` methods cannot be used to get the value. In that case, the `get_child` methods would need to be used.
+Thus, if any of these characters are present in the name key, the `get_by_path` methods cannot be used to get the value. In that case, the `get_child` methods would need to be used. Note that array indices in the default mode are 1-based (Fortran style).
 
-Alternately, [RFC 6901](https://tools.ietf.org/html/rfc6901) paths can be used to retrieve any variable in a JSON structure. To specify this method, set `use_rfc6901_paths ` in the appropriate `initialize` method to `.true.`.
+Alternately, [RFC 6901](https://tools.ietf.org/html/rfc6901) paths can be used to retrieve any variable in a JSON structure. Note that array indices in RFC 6901 mode are 0-based.
+
+The [JSONPath "Bracket Notation"](http://goessner.net/articles/JsonPath/) mode may also be used. This uses 1-based (Fortran-style) array indices like the default mode. An example path is: `$['store']['book'][0]['title']` (either single or double quotes may be used).
 
 ### Writing a JSON file
 
