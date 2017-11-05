@@ -79,7 +79,7 @@ Thus, if any of these characters are present in the name key, the `get_by_path` 
 
 Alternately, [RFC 6901](https://tools.ietf.org/html/rfc6901) paths can be used to retrieve any variable in a JSON structure. Note that array indices in RFC 6901 mode are 0-based.
 
-The [JSONPath "Bracket Notation"](http://goessner.net/articles/JsonPath/) mode may also be used. This uses 1-based (Fortran-style) array indices like the default mode. An example path is: `$['store']['book'][0]['title']` (either single or double quotes may be used).
+The [JSONPath "Bracket Notation"](http://goessner.net/articles/JsonPath/) mode may also be used. This uses 1-based (Fortran-style) array indices like the default mode. In this mode, every key is enclosed in square brackets and string keys are enclosed on quotes. An example path is: `$['store']['book'][0]['title']` (either single or double quotes may be used).
 
 ### Writing a JSON file
 
