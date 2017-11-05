@@ -75,7 +75,7 @@ For the default way, the following special characters are used to denote paths:
   .         - child object member
   [] or ()  - child array element
 ````
-Thus, if any of these characters are present in the name key, the `get_by_path` methods cannot be used to get the value. In that case, the `get_child` methods would need to be used. Note that array indices in the default mode are 1-based (Fortran style).
+Thus, if any of these characters are present in the name key, the `get_by_path` methods cannot be used to get the value. In that case, the `get_child` methods would need to be used. Note that array indices in the default mode are 1-based (Fortran style). The default mode is a subset of the [JSONPath](http://goessner.net/articles/JsonPath/) "dot notation" specification.
 
 Alternately, [RFC 6901](https://tools.ietf.org/html/rfc6901) paths can be used to retrieve any variable in a JSON structure. Note that array indices in RFC 6901 mode are 0-based.
 
