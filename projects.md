@@ -9,6 +9,8 @@
 
 ### Papers
 
+  [ [Google Scholar Search] ](https://scholar.google.com/scholar?hl=en&q=json-fortran)
+
 * J. Williams, R. D. Falck, and I. B. Beekman. "[Application of Modern Fortran to Spacecraft Trajectory Design and Optimization](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20180000413.pdf)", 2018 Space Flight Mechanics Meeting, AIAA SciTech Forum, (AIAA 2018-1451)
 * M. D. Hanwell, W. A. de Jong, and C. J. Harris, "[Open chemistry: RESTful web APIs, JSON, NWChem and the modern web application](https://jcheminf.springeropen.com/articles/10.1186/s13321-017-0241-z)", J Cheminform. 2017; 9: 55.
 * J. Hodson, D. F. Hunsaker, and R. Spall, "[Wing Optimization using Dual Number Automatic Differentiation in MachUp](https://www.researchgate.net/profile/Douglas_Hunsaker/publication/312109621_Wing_Optimization_using_Dual_Number_Automatic_Differentiation_in_MachUp/links/58894a1f458515701200f4cf/Wing-Optimization-using-Dual-Number-Automatic-Differentiation-in-MachUp.pdf)", 55th AIAA Aerospace Sciences, 2017.
