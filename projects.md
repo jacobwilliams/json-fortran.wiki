@@ -5,5 +5,11 @@
 * [Copernicus](https://www.nasa.gov/centers/johnson/copernicus/) -- Spacecraft Trajectory Design and Optimization Program
 * [EMsoft](https://github.com/marcdegraef/EMsoft) -- Electron Microscopy Diffraction and Image Computations
 * [feff85exafs](https://github.com/xraypy/feff85exafs) -- Feff for EXAFS: Open Source theoretical EXAFS fitting standards
-* E. Pagone, M. Jolly, K Salonitis, [The Development of a Tool to Promote Sustainability in Casting Processes](http://www.sciencedirect.com/science/article/pii/S2212827116309349), Procedia CIRP, Vol. 55, 2016, p. 53–58.
 * [OpenPDE](https://github.com/francescosalvadore/openpde) Open Environment for solving PDE
+
+### Papers
+
+* J. Williams, R. D. Falck, and I. B. Beekman. "[Application of Modern Fortran to Spacecraft Trajectory Design and Optimization](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20180000413.pdf)", 2018 Space Flight Mechanics Meeting, AIAA SciTech Forum, (AIAA 2018-1451)
+* M. D. Hanwell, W. A. de Jong, and C. J. Harris, "[Open chemistry: RESTful web APIs, JSON, NWChem and the modern web application](https://jcheminf.springeropen.com/articles/10.1186/s13321-017-0241-z)", J Cheminform. 2017; 9: 55.
+* E. Pagone, M. Jolly, and K Salonitis, [The Development of a Tool to Promote Sustainability in Casting Processes](http://www.sciencedirect.com/science/article/pii/S2212827116309349), Procedia CIRP, Vol. 55, 2016, p. 53–58.
+* J. Williams, "A New Plugin Architecture for the Copernicus Spacecraft Trajectory Optimization Program", AAS/AIAA Astrodynamics Specialist Conference, Vail, Colorado, Aug. 2015. AAS 15-606.
