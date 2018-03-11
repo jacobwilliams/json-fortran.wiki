@@ -5,7 +5,9 @@
 * [Copernicus](https://www.nasa.gov/centers/johnson/copernicus/) -- Spacecraft Trajectory Design and Optimization Program
 * [EMsoft](https://github.com/marcdegraef/EMsoft) -- Electron Microscopy Diffraction and Image Computations
 * [feff85exafs](https://github.com/xraypy/feff85exafs) -- Feff for EXAFS: Open Source theoretical EXAFS fitting standards
-* [OpenPDE](https://github.com/francescosalvadore/openpde) Open Environment for solving PDE
+* [OpenPDE](https://github.com/francescosalvadore/openpde) -- Open Environment for solving PDE
+* [CPL Library](https://github.com/edu159/cpl-library) -- Communications and topology management system for coupling any CFD solver to any molecular dynamics code written in either Python, C, C++ or Fortran.
+* [PLMC](https://github.com/fortranguy/PLMC) -- A simple Physics of Liquids Monte Carlo simulation code
 
 ### Papers
 
