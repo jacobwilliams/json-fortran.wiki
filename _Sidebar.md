@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Updating to v5.0|5.0 Changes]]
+* [[Options]]
 * Examples
   * [[Basic Examples|Example Usage]]
   * [[Graphviz Example]]
