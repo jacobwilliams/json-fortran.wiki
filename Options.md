@@ -1,0 +1,1 @@
+To set various options for parsing, file format, and data access, use the optional arguments to the various `initialize()` routines. See the documentation for [`json_initialize()`](http://jacobwilliams.github.io/json-fortran/proc/json_initialize.html) for details.
