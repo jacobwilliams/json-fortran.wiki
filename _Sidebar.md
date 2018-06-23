@@ -2,8 +2,8 @@
 
 * [[Home]]
 * [[Updating to v5.0|5.0 Changes]]
-* [[Options]]
 * Examples
+  * [[Options]]
   * [[Basic Examples|Example Usage]]
   * [[Graphviz Example]]
 * [[Unicode How To]]
