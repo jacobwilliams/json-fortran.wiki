@@ -9,6 +9,7 @@
 * [CPL Library](https://github.com/edu159/cpl-library) -- Communications and topology management system for coupling any CFD solver to any molecular dynamics code written in either Python, C, C++ or Fortran.
 * [PLMC](https://github.com/fortranguy/PLMC) -- A simple Physics of Liquids Monte Carlo simulation code
 * [CP2K](https://www.cp2k.org) -- Quantum chemistry and solid state physics software package
+* [libblas](https://github.com/schultzer/libblas) -- BLAS for Rust
 
 ### Papers
 
