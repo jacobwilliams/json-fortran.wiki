@@ -21,10 +21,10 @@ for more examples.
         call json%initialize()
 
         ! read the file
-        call json%load_file(filename = '../files/inputs/test1.json')
+        call json%load(filename = '../files/inputs/test1.json')
 
         ! print the file to the console
-        call json%print_file()
+        call json%print()
 
         ! extract data from the file
         ! [found can be used to check if the data was really there]
@@ -46,7 +46,7 @@ for more examples.
 
 JSON can also be read directly from a character string like so:
 ```fortran
-    call json%load_from_string('{"name": "Leonidas"}')
+    call json%deserialize('{"name": "Leonidas"}')
 ```
 
 ### Modifying variables in a JSON file
@@ -83,11 +83,12 @@ The [JSONPath "Bracket Notation"](http://goessner.net/articles/JsonPath/) mode m
 
 ### Writing a JSON file
 
-To print the JSON file (either to a file or the console), the `print_file` method can be used.  For the above example:
+To print the JSON file (either to a file or the console), the `print` method can be used.  For the above example:
 
 ```fortran
-    call json%print_file()         !prints to the console
-    call json%print_file(iunit)    !prints to the file connected to iunit
+    call json%print()         !prints to the console
+    call json%print(iunit)    !prints to the file connected to iunit
+    call json%print(filename) !prints to the filename (internal unit is used)
 ```
 
 ### Building a JSON file from scratch
