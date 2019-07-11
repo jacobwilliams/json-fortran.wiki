@@ -10,6 +10,7 @@
 * [PLMC](https://github.com/fortranguy/PLMC) -- A simple Physics of Liquids Monte Carlo simulation code
 * [CP2K](https://www.cp2k.org) -- Quantum chemistry and solid state physics software package
 * [libblas](https://github.com/schultzer/libblas) -- BLAS for Rust
+* [Amsterdam Modeling Suite](https://www.scm.com) -- Making Computational Chemistry Work For You
 
 ### Papers
 
