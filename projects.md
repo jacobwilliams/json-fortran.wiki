@@ -12,6 +12,7 @@
 * [libblas](https://github.com/schultzer/libblas) -- BLAS for Rust
 * [Amsterdam Modeling Suite](https://www.scm.com) -- Making Computational Chemistry Work For You
 * [West](https://github.com/west-code-development/West) -- WEST (Without Empty STates) is a massively parallel software for large scale electronic structure calculations within many-body perturbation theory.
+* [Simstrat](https://github.com/Eawag-AppliedSystemAnalysis/Simstrat) -- a one-dimensional physical lake model coupled to a biogeochemical library.
 
 ### Papers
 
