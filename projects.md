@@ -15,7 +15,7 @@
 * [Simstrat](https://github.com/Eawag-AppliedSystemAnalysis/Simstrat) -- a one-dimensional physical lake model coupled to a biogeochemical library.
 * [neural-fortran](https://github.com/modern-fortran/neural-fortran) -- A parallel neural net microframework
 * [ChiDG](https://github.com/nwukie/ChiDG) -- A Chimera-based, discontinuous Galerkin solver
-* [noresm2cmor](https://github.com/NorESMhub/noresm2cmor) -- A command line tool for cmorizing NorESM output
+* [noresm2cmor](https://github.com/NorESMhub/noresm2cmor) -- A command line tool for post-processing NorESM output using the Climate Model Output Rewriter (cmor) libraries
 
 ### Papers
 
