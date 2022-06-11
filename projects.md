@@ -14,6 +14,7 @@
 * [West](https://github.com/west-code-development/West) -- WEST (Without Empty STates) is a massively parallel software for large scale electronic structure calculations within many-body perturbation theory.
 * [Simstrat](https://github.com/Eawag-AppliedSystemAnalysis/Simstrat) -- a one-dimensional physical lake model coupled to a biogeochemical library.
 * [neural-fortran](https://github.com/modern-fortran/neural-fortran) -- A parallel neural net microframework
+* [ChiDG](https://github.com/nwukie/ChiDG) -- A Chimera-based, discontinuous Galerkin solver
 
 ### Papers
 
