@@ -3,6 +3,7 @@
 *Feel free to update this list to include your own project.*
 
 * [Amsterdam Modeling Suite](https://www.scm.com) -- Making Computational Chemistry Work For You
+* [cctrack](https://github.com/cerfacs-globc/cctrack) -- Cyclone Tracking Software based on the Sinclair algorithm.
 * [ChiDG](https://github.com/nwukie/ChiDG) -- A Chimera-based, discontinuous Galerkin solver
 * [Copernicus](https://www.nasa.gov/centers/johnson/copernicus/) -- Spacecraft Trajectory Design and Optimization Program
 * [CP2K](https://www.cp2k.org) -- Quantum chemistry and solid state physics software package
