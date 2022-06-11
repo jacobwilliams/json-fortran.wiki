@@ -16,6 +16,7 @@
 * [neural-fortran](https://github.com/modern-fortran/neural-fortran) -- A parallel neural net microframework
 * [ChiDG](https://github.com/nwukie/ChiDG) -- A Chimera-based, discontinuous Galerkin solver
 * [noresm2cmor](https://github.com/NorESMhub/noresm2cmor) -- A command line tool for post-processing NorESM output using the Climate Model Output Rewriter (cmor) libraries
+* [SIMPLE](https://github.com/hael/SIMPLE) -- Single-particle IMage Processing Linux Engine (SIMPLE) is an open-source software package for analysis of cryogenic transmission electron microscopy (cryo-EM) movies of single-particles (Single-Particle Analysis, SPA).
 
 ### Papers
 
