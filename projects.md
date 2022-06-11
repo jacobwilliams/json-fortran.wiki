@@ -2,22 +2,22 @@
 
 *Feel free to update this list to include your own project.*
 
+* [Amsterdam Modeling Suite](https://www.scm.com) -- Making Computational Chemistry Work For You
+* [ChiDG](https://github.com/nwukie/ChiDG) -- A Chimera-based, discontinuous Galerkin solver
 * [Copernicus](https://www.nasa.gov/centers/johnson/copernicus/) -- Spacecraft Trajectory Design and Optimization Program
+* [CP2K](https://www.cp2k.org) -- Quantum chemistry and solid state physics software package
+* [CPL Library](https://github.com/edu159/cpl-library) -- Communications and topology management system for coupling any CFD solver to any molecular dynamics code written in either Python, C, C++ or Fortran.
+* [cpl-library](https://github.com/Crompulence/cpl-library) -- CPL Library is a communications and topology management system for coupling any continuum fluid dynamics (CFD) solver to any molecular dynamics (MD) code written in either Python, C, C++ or Fortran. 
 * [EMsoft](https://github.com/marcdegraef/EMsoft) -- Electron Microscopy Diffraction and Image Computations
 * [feff85exafs](https://github.com/xraypy/feff85exafs) -- Feff for EXAFS: Open Source theoretical EXAFS fitting standards
-* [OpenPDE](https://github.com/francescosalvadore/openpde) -- Open Environment for solving PDE
-* [CPL Library](https://github.com/edu159/cpl-library) -- Communications and topology management system for coupling any CFD solver to any molecular dynamics code written in either Python, C, C++ or Fortran.
-* [PLMC](https://github.com/fortranguy/PLMC) -- A simple Physics of Liquids Monte Carlo simulation code
-* [CP2K](https://www.cp2k.org) -- Quantum chemistry and solid state physics software package
 * [libblas](https://github.com/schultzer/libblas) -- BLAS for Rust
-* [Amsterdam Modeling Suite](https://www.scm.com) -- Making Computational Chemistry Work For You
-* [West](https://github.com/west-code-development/West) -- WEST (Without Empty STates) is a massively parallel software for large scale electronic structure calculations within many-body perturbation theory.
-* [Simstrat](https://github.com/Eawag-AppliedSystemAnalysis/Simstrat) -- a one-dimensional physical lake model coupled to a biogeochemical library.
 * [neural-fortran](https://github.com/modern-fortran/neural-fortran) -- A parallel neural net microframework
-* [ChiDG](https://github.com/nwukie/ChiDG) -- A Chimera-based, discontinuous Galerkin solver
 * [noresm2cmor](https://github.com/NorESMhub/noresm2cmor) -- A command line tool for post-processing NorESM output using the Climate Model Output Rewriter (cmor) libraries
+* [OpenPDE](https://github.com/francescosalvadore/openpde) -- Open Environment for solving PDE
+* [PLMC](https://github.com/fortranguy/PLMC) -- A simple Physics of Liquids Monte Carlo simulation code
 * [SIMPLE](https://github.com/hael/SIMPLE) -- Single-particle IMage Processing Linux Engine (SIMPLE) is an open-source software package for analysis of cryogenic transmission electron microscopy (cryo-EM) movies of single-particles (Single-Particle Analysis, SPA).
-* [cpl-library](https://github.com/Crompulence/cpl-library) -- CPL Library is a communications and topology management system for coupling any continuum fluid dynamics (CFD) solver to any molecular dynamics (MD) code written in either Python, C, C++ or Fortran. 
+* [Simstrat](https://github.com/Eawag-AppliedSystemAnalysis/Simstrat) -- a one-dimensional physical lake model coupled to a biogeochemical library.
+* [West](https://github.com/west-code-development/West) -- WEST (Without Empty STates) is a massively parallel software for large scale electronic structure calculations within many-body perturbation theory.
 
 ### Papers
 
