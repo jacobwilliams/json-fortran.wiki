@@ -19,6 +19,7 @@
 * [SIMPLE](https://github.com/hael/SIMPLE) -- Single-particle IMage Processing Linux Engine (SIMPLE) is an open-source software package for analysis of cryogenic transmission electron microscopy (cryo-EM) movies of single-particles (Single-Particle Analysis, SPA).
 * [Simstrat](https://github.com/Eawag-AppliedSystemAnalysis/Simstrat) -- a one-dimensional physical lake model coupled to a biogeochemical library.
 * [West](https://github.com/west-code-development/West) -- WEST (Without Empty STates) is a massively parallel software for large scale electronic structure calculations within many-body perturbation theory.
+* [GENESIS](https://github.com/genesis-release-r-ccs/genesis) Molecular Dynamics software.
 
 ### Papers
 
