@@ -21,6 +21,7 @@
 * [West](https://github.com/west-code-development/West) -- WEST (Without Empty STates) is a massively parallel software for large scale electronic structure calculations within many-body perturbation theory.
 * [GENESIS](https://github.com/genesis-release-r-ccs/genesis) -- Molecular Dynamics software.
 * [Neko](https://github.com/ExtremeFLOW/neko) -- Portable framework for high-order spectral element flow simulations.
+* [ReMKiT1D](https://github.com/ukaea/ReMKiT1D) -- Reactive Multifluid and Kinetic Transport in 1D
 
 ### Papers
 
