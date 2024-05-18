@@ -22,6 +22,7 @@
 * [GENESIS](https://github.com/genesis-release-r-ccs/genesis) -- Molecular Dynamics software.
 * [Neko](https://github.com/ExtremeFLOW/neko) -- Portable framework for high-order spectral element flow simulations.
 * [ReMKiT1D](https://github.com/ukaea/ReMKiT1D) -- Reactive Multifluid and Kinetic Transport in 1D
+* [WumingPIC2D](https://github.com/WumingCode/WumingPIC2D) -- Two-dimentional, special relativistic, electromagnetic particle-in-cell simulation code for general puposes in space and astrophysical plasmas.
 
 ### Papers
 
