@@ -19,6 +19,7 @@
 * [OpenPDE](https://github.com/francescosalvadore/openpde) -- Open Environment for solving PDE
 * [PLMC](https://github.com/fortranguy/PLMC) -- A simple Physics of Liquids Monte Carlo simulation code
 * [ReMKiT1D](https://github.com/ukaea/ReMKiT1D) -- Reactive Multifluid and Kinetic Transport in 1D
+* [SEMBA-FDTD](https://github.com/salvaugres/semba-fdtd) -- Finite-differences in time domain solver with special focus on EMC problems.
 * [SIMPLE](https://github.com/hael/SIMPLE) -- Single-particle IMage Processing Linux Engine (SIMPLE) is an open-source software package for analysis of cryogenic transmission electron microscopy (cryo-EM) movies of single-particles (Single-Particle Analysis, SPA).
 * [Simstrat](https://github.com/Eawag-AppliedSystemAnalysis/Simstrat) -- a one-dimensional physical lake model coupled to a biogeochemical library.
 * [West](https://github.com/west-code-development/West) -- WEST (Without Empty STates) is a massively parallel software for large scale electronic structure calculations within many-body perturbation theory.
